@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+python-multipart
+langchain
+langchain-groq
+langgraph
+pdf2markdown4llm
+PyPDF2
+pydub
+faster-whisper
+pyannote.audio
+python-dotenv
+sentence-transformers
+torch
+torchaudio

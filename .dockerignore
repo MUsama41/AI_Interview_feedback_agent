@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.git
+.gitignore
+docker-compose.yml
+docker-compose.override.yml
+uploads/
+markdowns/
+data/
+*.pdf
+*.wav
+*.mp4
+*.json
